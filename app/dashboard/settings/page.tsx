@@ -1,0 +1,2 @@
+import { supabaseServer } from "@/lib/supabase/server"; import { Title } from "@/components/dash/Bits"; import { SettingsForm } from "@/components/dash/Clients";
+export default async function Page() { const sb = await supabaseServer(); const { data: { user } } = await sb.auth.getUser(); return (<><Title t="Settings" s="Account and security." /><SettingsForm email={user!.email ?? ""} name={(user!.user_metadata?.full_name as string) ?? ""} /></>); }

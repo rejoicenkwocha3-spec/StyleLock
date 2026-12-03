@@ -1,0 +1,2 @@
+export function Title({ t, s }: { t: string; s?: string }) { return <div className="mb-8"><h1 className="text-[30px] font-medium tracking-tight">{t}</h1>{s && <p className="mt-1 text-ink/60">{s}</p>}</div>; }
+export function SetupNotice() { return <div className="mb-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-900"><b>Database setup needed.</b> Run <code>supabase/schema.sql</code> in your Supabase SQL editor to enable the brand kit, library, usage tracking and plans.</div>; }
